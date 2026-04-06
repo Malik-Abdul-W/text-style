@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold Text Generator – Convert Normal Text into Bold Instantly</title>
+    <meta name="description" content="Use our free Bold Text Generator to convert text to bold. Copy and paste stylish bold fonts online instantly for social media, gaming, and more.">
+    <meta name="keywords" content="bold text generator, convert text to bold, stylish bold fonts online, text to bold converter, free bold text">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-bold"></i>
+                    BoldGen
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="tool.html">Tool</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="tool.html" class="btn btn-primary" style="display: none; @media(min-width: 768px){display: flex;}">
+                        Try Tool <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <button class="menu-btn" aria-label="Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero container">
+            <div class="hero-tag">🔥 100% Free & Online</div>
+            <h1>Make Your Text <br> <span class="typing-container"><span id="typing-text" class="typing-text">Bold</span></span></h1>
+            <p>Convert your normal text into stylish bold fonts instantly. Perfect for Instagram, Facebook, Twitter, and other platforms where you want your text to stand out.</p>
+            
+            <div class="hero-btns">
+                <a href="tool.html" class="btn btn-primary">
+                    Start Generating <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </a>
+                <a href="#how-it-works" class="btn btn-outline">
+                    How it Works <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Social Proof Section -->
+        <section class="social-proof container animate-on-scroll">
+            <p class="social-proof-text">Trusted by thousands of creators across</p>
+            <div class="social-logos">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-discord"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-tiktok"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+                <i class="fa-brands fa-twitch"></i>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features container">
+            <div class="section-header animate-on-scroll">
+                <h2>Why Use Our Generator?</h2>
+                <p>We provide the best tools to convert text to bold hassle-free with modern stylish outcomes.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Fast Conversion</h3>
+                    <p>Experience real-time text transformation. As you type, your text is instantly converted into multiple bold text styles without any delay.</p>
+                </div>
+                
+                <div class="feature-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-copy"></i>
+                    </div>
+                    <h3>Copy with One Click</h3>
+                    <p>No need to manually highlight and copy. Just click the "copy" button next to your favorite style, and it's securely stored in your clipboard.</p>
+                </div>
+                
+                <div class="feature-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3>Works on All Devices</h3>
+                    <p>Our online bold text generator works seamlessly across mobile phones, tablets, and desktop computers. No app installation required!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section container animate-on-scroll">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="counter" data-target="5000000">0</h3>
+                    <p>Words Converted</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="20">0</h3>
+                    <p>Unique Styles</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <p>% Free Always</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="24">0</h3>
+                    <p>Hours Uptime</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="features container">
+            <div class="section-header animate-on-scroll">
+                <h2>How It Works</h2>
+                <p>Getting stylish bold fonts online is simpler than you think.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-keyboard"></i>
+                    </div>
+                    <h3>1. Type your text</h3>
+                    <p>Enter or paste your text into the input area on the tool page.</p>
+                </div>
+                
+                <div class="feature-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3>2. Preview Styles</h3>
+                    <p>See your text instantly previewed in Serif Bold, Sans-Serif Bold, and Italic Bold.</p>
+                </div>
+                
+                <div class="feature-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-share-nodes"></i>
+                    </div>
+                    <h3>3. Copy & Share</h3>
+                    <p>Click copy on your favorite style and paste it to Instagram, Facebook, or WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Comparison Section -->
+        <section class="comparison-section container animate-on-scroll">
+            <div class="section-header">
+                <h2>Why Go Bold?</h2>
+                <p>See the difference styling makes in capturing attention.</p>
+            </div>
+            
+            <div class="comparison-grid">
+                <div class="comparison-card boring">
+                    <h4>Boring Normal Text</h4>
+                    <div class="mock-message">
+                        Hey! Check out my new drop! Link in bio.
+                    </div>
+                </div>
+                <div class="comparison-card awesome">
+                    <div class="winner-badge"><i class="fa-solid fa-crown"></i> Winner</div>
+                    <h4>BoldGen Output</h4>
+                    <div class="mock-message">
+                        𝗛𝗲𝘆! 𝗖𝗵𝗲𝗰𝗸 𝗼𝘂𝘁 𝗺𝘆 𝗻𝗲𝘄 𝗱𝗿𝗼𝗽! 𝗟𝗶𝗻𝗸 𝗶𝗻 𝗯𝗶𝗼.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Content Section -->
+        <section class="container" style="padding: 2rem 0 4rem;">
+            <div class="content-block animate-on-scroll">
+                <h2>About Our Bold Text Generator</h2>
+                <p>If you're looking for an online tool to make your posts, gamer tags, or chatting experience pop out, you're in the right place. Most social media platforms and games don't support rich text formatting natively. By using our <strong>bold text generator</strong>, you bypass those limitations by utilizing robust Unicode characters.</p>
+                <p>Whenever you <strong>convert text to bold</strong> here, you're actually generating specific mathematical alphanumerics that visually simulate bold letters. These <strong>stylish bold fonts online</strong> are fully supported by standard browsers and applications.</p>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section container animate-on-scroll">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our bold text generator.</p>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Does this work on Instagram and Discord?</span> <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Yes! Because our generator uses Unicode characters rather than actual font files, the bold text works perfectly on almost all platforms, including Instagram bios, Discord channels, Twitter, and Facebook.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Is it completely free to use?</span> <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>Absolutely. You can generate and copy as much bold text as you want without any limits, registrations, or paywalls.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Why do some characters look like square boxes?</span> <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">
+                            <p>This happens when a specific device or browser does not fully support the latest Unicode characters. Most modern devices, including updated Androids and iPhones, will display them perfectly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section container animate-on-scroll">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h2>Join 10,000+ Creators</h2>
+                    <p>Get the latest updates on new font styles and exclusive social media growth tips straight to your inbox.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing!');">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-bold"></i>
+                        BoldGen
+                    </a>
+                    <p>The ultimate free online tool to convert your normal text into stylish bold fonts instantly. Elevate your online presence with beautiful typography.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home Page</a></li>
+                        <li><a href="tool.html">Generator Tool</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal & Info</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="contact.html">Report Issue</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 This website is made by Abdul Wahab and all rights are reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

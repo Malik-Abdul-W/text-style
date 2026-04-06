@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bold Text Generator Tool – Convert Text to Bold</title>
+    <meta name="description" content="Generate bold text instantly with our online Bold Text Generator tool. Type, preview, and copy stylish bold fonts online in a click.">
+    <meta name="keywords" content="bold text generator, convert text to bold, online text tools, bold unicode, stylish text">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Library -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-bold"></i>
+                    BoldGen
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tool.html" class="active">Tool</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="menu-btn" aria-label="Menu">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="page-header container">
+            <h1><i class="fa-solid fa-wand-magic-sparkles" style="color: var(--primary);"></i> Bold Text Generator</h1>
+            <p style="color: var(--text-muted); font-size: 1.25rem;">Type your text below and let the magic happen.</p>
+        </section>
+
+        <section class="container">
+            <div class="tool-container">
+                <div class="textarea-wrapper">
+                    <textarea id="text-input" placeholder="Type or paste your text here to convert it into bold..."></textarea>
+                    <div class="textarea-actions">
+                        <button id="clear-btn" class="action-btn" title="Clear text">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="results-container">
+                    <div class="results-header">
+                        <h3 style="font-size: 1.25rem;">Generated Styles</h3>
+                        <span style="font-size: 0.875rem; color: var(--text-muted);"><i class="fa-regular fa-bell"></i> Live Preview</span>
+                    </div>
+
+                    <div class="result-list">
+                        <!-- Serif Bold -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Serif Bold</div>
+                                <div id="output-serif" class="result-text">Your bold serif text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-serif" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Sans-Serif Bold -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Sans-Serif Bold</div>
+                                <div id="output-sans" class="result-text">Your bold sans-serif text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-sans" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Bold Italic -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Bold Italic</div>
+                                <div id="output-italic" class="result-text">Your bold italic text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-italic" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Italic Sans-Serif -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Italic Sans-Serif</div>
+                                <div id="output-italic-sans" class="result-text">Your italic sans-serif text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-italic-sans" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Bold Italic Sans-Serif -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Bold Italic Sans-Serif</div>
+                                <div id="output-bold-italic-sans" class="result-text">Your bold italic sans-serif text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-bold-italic-sans" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Script -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Script</div>
+                                <div id="output-script" class="result-text">Your script text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-script" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Bold Script -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Bold Script</div>
+                                <div id="output-bold-script" class="result-text">Your bold script text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-bold-script" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Fraktur -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Fraktur</div>
+                                <div id="output-fraktur" class="result-text">Your fraktur text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-fraktur" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Double Struck -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Double Struck</div>
+                                <div id="output-double-struck" class="result-text">Your double-struck text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-double-struck" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Monospace -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Monospace</div>
+                                <div id="output-monospace" class="result-text">Your monospace text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-monospace" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Italic Serif -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Italic Serif</div>
+                                <div id="output-italic-serif" class="result-text">Your italic serif text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-italic-serif" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Small Caps -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Small Caps</div>
+                                <div id="output-smallcaps" class="result-text">Your small caps text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-smallcaps" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Circled -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Circled (Bubble)</div>
+                                <div id="output-circled" class="result-text">Your circled text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-circled" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Negative Circled -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Negative Circled</div>
+                                <div id="output-negative-circled" class="result-text">Your negative circled text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-negative-circled" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Squared -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Squared</div>
+                                <div id="output-squared" class="result-text">Your squared text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-squared" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Fullwidth -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Fullwidth / Vaporwave</div>
+                                <div id="output-fullwidth" class="result-text">Your fullwidth text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-fullwidth" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Parenthesized -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Parenthesized</div>
+                                <div id="output-parenthesized" class="result-text">Your parenthesized text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-parenthesized" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Upside Down -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Upside Down</div>
+                                <div id="output-upsidedown" class="result-text">Your upside down text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-upsidedown" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Strikethrough -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Strikethrough</div>
+                                <div id="output-strikethrough" class="result-text">Your strikethrough text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-strikethrough" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+
+                        <!-- Underline -->
+                        <div class="result-item">
+                            <div class="result-content">
+                                <div class="result-label">Underline</div>
+                                <div id="output-underline" class="result-text">Your underlined text will appear here...</div>
+                            </div>
+                            <button class="copy-btn" data-target="output-underline" title="Copy to clipboard">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-block animate-on-scroll">
+                <h2>Tip for Best Results</h2>
+                <p>The text generated by our tool utilizes Unicode characters which bypass font stylings. You can paste this text anywhere on the internet including Discord, Instagram BIOS, tweets, YouTube titles, and more. A few older devices may sometimes display square blocks instead of characters, but rest assured, your text is completely stylish and bold to the majority of users worldwide.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Copy Success Tooltip -->
+    <div id="copy-tooltip" class="copy-success-tooltip">
+        <i class="fa-solid fa-circle-check"></i> Text copied to clipboard!
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fa-solid fa-bold"></i>
+                        BoldGen
+                    </a>
+                    <p>The ultimate free online tool to convert your normal text into stylish bold fonts instantly. Elevate your online presence with beautiful typography.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home Page</a></li>
+                        <li><a href="tool.html">Generator Tool</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal & Info</h4>
+                    <ul>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="contact.html">Report Issue</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 This website is made by Abdul Wahab and all rights are reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
